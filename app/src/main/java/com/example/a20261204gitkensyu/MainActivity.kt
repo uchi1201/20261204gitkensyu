@@ -29,7 +29,8 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
+//
+//衝突くく
 //うちくんがボタンを作ったよ
 //あいうえおかきくけこ
 
