@@ -36,6 +36,7 @@ class MainActivity : ComponentActivity() {
 
 //おなかがすいた
 //こんにちは
+//ぱぴぷぺぽ
 
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
