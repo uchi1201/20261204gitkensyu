@@ -30,6 +30,9 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+//うちくんがボタンを作ったよ
+//あいうえおかきくけこ
+
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
